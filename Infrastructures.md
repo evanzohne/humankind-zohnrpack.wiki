@@ -304,3 +304,52 @@
 
 ### Level 3 - Museum
 - +1 Science per Population -> +3 Science per Population
+
+# Harbor
+## Family 1 - Fishing
+### Level 1 - Fishery
+- +3 Food on Harbor -> +1 Food on Harbor
+- +0 Food on Coastal Water -> +1 Food on Coastal Water
+- +0 Food on Lake -> +1 Food on Lake
+
+### Level 2 - Whale Fishing
+- +0 Food on Harbor -> +1 Food on Harbor
+- +1 Food on Coastal Water
+- +1 Food on Lake
+
+### Level 3 - Pisciculture
+- +0 Food on Harbor -> +1 Food on Harbor
+- +0 Pollution on Harbor -> +2 Pollution on Harbor
+- +2 Food on Coastal Water -> +1 Food on Coastal Water
+- +2 Food on Lake -> +1 Food on Lake
+
+## Family 2 - Sea Trade
+### Level 1 - Fishmonger
+- +3 Money on Harbor -> +1 Money on Harbor
+
+### Level 2 - Great Fishmarket
+- +5 Money per Naval Trade Route -> +1 Money per Naval Trade Route
+- +4 Money on Harbor -> +1 Money on Harbor
+
+### Level 3 - Seafood Wholesalers
+- +5 Money per Naval Trade Route -> +1 Money per Naval Trade Route
+- +5 Money on Harbor -> +1 Money on Harbor
+
+# Influence
+## Family (Industry 00) - Pottery Workshop
+### Level 1 - Pottery Workshop
+- +4 Influence on Main Plaza -> +1 Influence on Main Plaza
+- +0 Influence on Administrative Center -> +1 Influence on Administrative Center
+
+## Family (PublicOrder03) - Entertainment
+### Level 1 - Theater
+- +4 Influence on Main Plaza -> +1 Influence on Main Plaza
+- +0 Influence on Administrative Center -> +1 Influence on Administrative Center
+
+### Level 2 - Playhouse
+- +4 Influence on Main Plaza -> +1 Influence on Main Plaza
+- +0 Influence on Administrative Center -> +1 Influence on Administrative Center
+
+### Level 3 - Cinema
+- +6 Influence on Main Plaza -> +1 Influence on Main Plaza
+- +0 Influence on Administrative Center -> +1 Influence on Administrative Center
