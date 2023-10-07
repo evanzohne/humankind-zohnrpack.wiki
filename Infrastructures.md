@@ -193,3 +193,53 @@
 - +0 Money on Oil Deposit -> +1000 Money on Oil Deposit
 - +2 Pollution on Oil Deposit -> +6 Pollution on Oil Deposit
 - +2 Access on Oil Deposit
+
+# Money
+## Family 1 - Banking
+### Level 1 - Bank
+- +10% Money -> +20% Money
+
+### Level 2 - Financial District
+- +1 Money per number of attached Territory per Oil -> +1 Money per Trader per Oil Access
+- +15% Money -> +30% Money
+- +0 Pollution on Main Plaza -> +2 Pollution on Main Plaza
+- +0 Pollution on Administrative Center -> +2 Pollution on Administrative Center
+- +2 Pollution on Makers Quarter -> +0 Pollution on Makers Quarter
+
+## Family 2 - Distribution
+### Level 1 - Food Market
+- +2 Money on Market Quarter -> +3 Money on Market Quarter
+- +1 Money on Market Quarter per adjacent Market Quarter -> +3 Money on Market Quarter per adjacent Market Quarter
+- +0 Money on Market Quarter per adjacent Farmers Quarter -> +3 Money on Market Quarter per adjacent Farmers Quarter
+
+### Level 2 - Food Plaza
+- +10% Money -> +0 Money
+- +3 Money on Market Quarter -> +6 Money on Market Quarter
+- +2 Money on Market Quarter per adjacent Market Quarter -> +18 Money on Market Quarter per adjacent Market Quarter
+- +0 Money on Market Quarter per adjacent Farmer Quarter -> +18 Money on Market Quarter per adjacent Farmer Quarter
+
+## Family 3 - Taxation
+### Level 1 - Levy Administration
+- +3 Money on Main Plaza -> +6 Money on Main Plaza
+- +0 Money on Administrative Center -> +6 Money on Administrative Center
+
+### Level 2 - Taxation Office
+- +5 Money on Main Plaza -> +12 Money on Main Plaza
+- +0 Money on Administrative Center -> +12 Money on Administrative Center
+- +3 Money on Luxury Resource Deposit -> +12 Money on Luxury Resource Deposit
+
+## Family 4 - Trading
+### Level 1 - Commodity Market
+- +2 Money per Trader -> +9 Money per Trader
+- +0 Trader Slots -> +1 Trader Slot on Market Quarter
+
+### Level 2 - Stock Exchange
+- +2 Money per Trader -> +12 Money per Trader
+- +0 Trader Slot -> +2 Trader Slot on Market Quarter
+
+## Family 5 - Trading Taxation
+### Level 1 - Customs Farm
+- +1 Money generated from on-going Trade -> +2 Money generated from on-going Trade
+
+### Level 2 - Customs Agency
+- +10% Money generated from on-going Trade -> +25% Money generated from on-going Trade
