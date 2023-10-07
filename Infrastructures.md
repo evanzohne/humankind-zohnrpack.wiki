@@ -1,40 +1,195 @@
-### Food
-Family 1 - Animal Husbandry
-- Level 1 - Animal Barns
-  - +1 Food per Horse Access -> +1% Food per Horse Access
-  - +1 Food on Farmers Quarter
-  - +1 Food on Farmers Quarter per adjacent Farmers Quarter
-- Level 2 - Factory Farming
-  - +2 Farmer Slots on City -> +1 Trader Slot per Farmers Quarter
-  - +2 Food on Farmers Quarter -> +1 Money on Farmers Quarter
-  - +2 Food on Farmers Quarter per adjacent Farmers Quarter -> +1 Money on Farmers Quarter per adjacent Farmers Quarter
-  - +2 Pollution on Farmers Quarter
+# Food
+### Family 1 - Animal Husbandry
+Level 1 - Animal Barns
+- +1 Food per Horse Access -> +1% Food per Horse Access
+- +1 Food on Farmers Quarter
+- +1 Food on Farmers Quarter per adjacent Farmers Quarter
 
-Family 2 - Fertilization
-- Level 1 - Fertilizer Plant
-  - +10% Food -> +1% Food per Saltpetre Access
-- Level 2 - Drone-assisted Fertilizer Plant
-  - +10% Food -> +1% Food per Aluminum Access
+Level 2 - Factory Farming
+- +2 Farmer Slots on City -> +1 Trader Slot per Farmers Quarter
+- +2 Food on Farmers Quarter -> +1 Money on Farmers Quarter
+- +2 Food on Farmers Quarter per adjacent Farmers Quarter -> +1 Money on Farmers Quarter per adjacent Farmers Quarter
+- +2 Pollution on Farmers Quarter
 
-Family 3 - Grain Stockage
-- Level 1 - Granary
-  - +1 Farmer Slot -> +0 Farmer Slot
-  - +2 Food per Farmers -> -5% Population Consumption
-- Level 2 - Grain Silos
-  - +1 Farmer Slot -> +0 Farmer Slot
-  - +2 Food per Farmers -> -5% Population Consumption
-- Level 3 - Industrial Silos
-  - +1 Farmer Slot -> +0 Farmer Slot
-  - +2 Food per Farmers -> -5% Population Consumption
-  - +1 Pollution on Farmers Quarter
+### Family 2 - Fertilization
+Level 1 - Fertilizer Plant
+- +10% Food -> +1% Food per Saltpetre Access
 
-Family 4 - Irrigation
-- Level 1 - Flood Irrigation
-  - +2 Food on River -> +1 Food on River
-  - +0 Food on Prairie -> +1 Food on Prairie
-  - +0 Food on Dry Grass -> +1 Food on Dry Grass
-- Level 2 - Artificial Reservoirs
-  - +2 Food on River -> +1 Food on River
-  - +0 Food on Prairie -> +1 Food on Prairie
-  - +0 Food on Dry Grass -> +1 Food on Dry Grass
+Level 2 - Drone-assisted Fertilizer Plant
+- +10% Food -> +1% Food per Aluminum Access
 
+### Family 3 - Grain Stockage
+Level 1 - Granary
+- +1 Farmer Slot -> +0 Farmer Slot
+- +2 Food per Farmers -> -5% Population Consumption
+
+Level 2 - Grain Silos
+- +1 Farmer Slot -> +0 Farmer Slot
+- +2 Food per Farmers -> -5% Population Consumption
+
+Level 3 - Industrial Silos
+- +1 Farmer Slot -> +0 Farmer Slot
+- +2 Food per Farmers -> -5% Population Consumption
+- +1 Pollution on Farmers Quarter
+
+### Family 4 - Irrigation
+Level 1 - Flood Irrigation
+- +2 Food on River -> +1 Food on River
+- +0 Food on Prairie -> +1 Food on Prairie
+- +0 Food on Dry Grass -> +1 Food on Dry Grass
+
+Level 2 - Artificial Reservoirs
+- +2 Food on River -> +1 Food on River
+- +0 Food on Prairie -> +1 Food on Prairie
+- +0 Food on Dry Grass -> +1 Food on Dry Grass
+
+# Industry
+### Family 1 - Coal Energy
+Level 1 - Forge
+- +1 Industry per Copper Access -> +1 Industry per Worker per Copper Access
+- +1 Industry on Makers Quarter
+- +1 Industry on Makers Quarter per adjacent Makers Quarter
+
+Level 2 - Charcoal Kiln
+- +1 Industry on Makers Quarter -> +2 Industry on Makers Quarter
+- +1 industry on Makers Quarter per adjacent Makers Quarter -> +2 Industry on Makers Quarter per adjacent Makers Quarter
+- +2 Access on Copper Deposit
+
+Level 3 - High Furnace
+- +1 Industry on Makers Quarter -> +3 Industry on Makers Quarter
+- +1 industry on Makers Quarter per adjacent Makers Quarter -> +3 Industry on Makers Quarter per adjacent Makers Quarter
+- +2 Access on Iron Deposit
+
+Level 4 - Coal Plant
+- +5 Industry per Coal Access -> +1 Industry per Worker per Coal Access
+- +2 Industry on Makers Quarter -> +4 Industry on Makers Quarter
+- +1 Industry on Makers Quarter per adjacent Makers Quarter -> +4 Industry on Makers Quarter per adjacent Makers Quarter
+- +2 Pollution on Makers Quarter -> +1 Pollution on Makers Quarter
+
+### Family 2 - Lumbering
+Level 1 - Lumber Yard
+- +1 Industry on Forest
+- +1 Industry on Woodland
+
+Level 2 - Sawmill
+- +2 Industry on Tile producing Industry -> +1 Industry on Tile producing Industry
+- +1 Pollution on Makers Quarter
+
+### Family 3 - Quarrying
+Level 1 - Stoneworks
+- +1 Industry on Mountain
+- +1 Industry on Rocky Field
+- +1 Industry on Stone Field
+
+Level 2 - Conveyor Belt
+- +0 Industry on Mountain -> +1 Industry on Mountain
+- +2 Industry on Rocky Field -> +1 Industry on Rocky Field
+- +2 Industry on Stone Field -> +1 Industry on Stone Field
+- +0 Pollution on Copper Deposit -> +1 Pollution on Copper Deposit
+- +0 Access on Copper Deposit -> +2 Access on Copper Deposit
+- +0 Pollution on Iron Deposit -> +1 Pollution on Iron Deposit
+- +0 Access on Iron Deposit -> +2 Access on Iron Deposit
+- +0 Pollution on Saltpetre Deposit -> +1 Pollution on Saltpetre Deposit
+- +0 Access on Saltpetre Deposit -> +2 Access on Saltpetre Deposit
+- +2 Pollution on Coal Deposit -> +1 Pollution on Coal Deposit
+- +2 Access on Coal Deposit
+
+Level 3 - Quarrying Machinery
+- +2 Industry on Tile producing Industry -> +0 Industry on Tile producing Industry
+- +0 Industry on Mountain -> +1 Industry on Mountain
+- +0 Industry on Rocky Field -> +1 Industry on Rocky Field
+- +0 Industry on Stone Field -> +1 Industry on Stone Field
+- +2 Pollution on Makers Quarter
+- +0 Pollution on Copper Deposit -> +2 Pollution on Copper Deposit
+- +0 Access on Copper Deposit -> +2 Access on Copper Deposit
+- +0 Pollution on Iron Deposit -> +2 Pollution on Iron Deposit
+- +0 Access on Iron Deposit -> +2 Access on Iron Deposit
+- +0 Pollution on Saltpetre Deposit -> +2 Pollution on Saltpetre Deposit
+- +0 Access on Saltpetre Deposit -> +2 Access on Saltpetre Deposit
+- +0 Pollution on Coal Deposit -> +2 Pollution on Coal Deposit
+- +0 Access on Coal Deposit -> +2 Access on Coal Deposit
+- +0 Pollution on Aluminum Deposit -> +3 Pollution on Aluminum Deposit
+- +2 Access on Aluminum Deposit
+
+Level 4 - In-Situ Mine
+- +0 Industry on Mountain -> +4 Industry on Mountain
+- +2 Industry on Rocky Field -> +4 Industry on Rocky Field
+- +2 Industry on Stone Field -> +4 Industry on Stone Field
+- +0 Pollution on Copper Deposit -> +3 Pollution on Copper Deposit
+- +0 Access on Copper Deposit -> +2 Access on Copper Deposit
+- +0 Pollution on Iron Deposit -> +3 Pollution on Iron Deposit
+- +0 Access on Iron Deposit -> +2 Access on Iron Deposit
+- +0 Pollution on Saltpetre Deposit -> +3 Pollution on Saltpetre Deposit
+- +0 Access on Saltpetre Deposit -> +2 Access on Saltpetre Deposit
+- +0 Pollution on Coal Deposit -> +3 Pollution on Coal Deposit
+- +0 Access on Coal Deposit -> +2 Access on Coal Deposit
+- +0 Pollution on Aluminum Deposit -> +3 Pollution on Aluminum Deposit
+- +0 Access on Aluminum Deposit -> +2 Access on Aluminum Deposit
+- +2 Pollution on Uranium Deposit -> +6 Pollution on Uranium Deposit
+- +2 Access on Uranium Deposit
+
+### Family 4 - River Exploitation
+Level 1 - Watermill
+- +2 Industry on River -> +1 Industry on River
+
+Level 2 - Hydroelectric Dam
+- +3 Industry on River -> +1% Industry
+- +0 Pollution on Main Plaza -> -10% Pollution on Main Plaza
+- +0 Pollution on Administrative Center -> -10% Pollution on Administrative Center
+- -1 Pollution on Train Station -> -10% Pollution on Train Station
+- -2 Pollution on Airport -> +0 Pollution on Airport
+- -10% Pollution on Makers Quarter
+
+### Family 5 - Workplace
+Level 1 - Artisan Workshop
+- +1 Industry per Worker -> +3 Industry per Worker
+- +2 Worker Slots -> +1 Worker Slot on Makers Quarter
+
+Level 2 - Manufactory
+- +1 Industry per Worker -> +6 Industry per Worker
+- +2 Worker Slots -> +2 Worker Slot on Makers Quarter
+- +2 Access on Saltpetre Deposit
+
+Level 3 - Factory
+- +2 Industry per Worker -> +9 Industry per Worker
+- +3 Worker Slots -> +3 Worker Slots on Makers Quarter
+- +1 Pollution on Makers Quarter
+
+Level 4 - Automated Factory
+- +1 Industry per Worker -> +36 Industry per Worker
+- +3 Worker Slots -> -6 Worker Slots on Makers Quarter
+- +2 Pollution on Makers Quarter
+
+### Family 6 - Nuclear Energy
+Level 1 - Nuclear Plant
+- +1% Industry per Uranium
+- +0 Pollution on Main Plaza -> -30% Pollution on Main Plaza
+- +0 Pollution on Administrative Center -> -30% Pollution on Administrative Center
+- -1 Pollution on Train Station -> -30% Pollution on Train Station
+- -2 Pollution on Airport -> +0 Pollution on Airport
+- -30% Pollution on Makers Quarter
+
+### Family 7 - Solar Energy
+Level 1 - Solar Farm
+- +3% Industry -> +1% Industry
+- +0 Pollution on Main Plaza -> -20% Pollution on Main Plaza
+- +0 Pollution on Administrative Center -> -20% Pollution on Administrative Center
+- -1 Pollution on Train Station -> -20% Pollution on Train Station
+- -2 Pollution on Airport -> +0 Pollution on Airport
+- -20% Pollution on Makers Quarter
+
+### Family 8 - Wind Energy
+Level 1 - Wind Farm
+- +2% Industry -> +1% Industry
+- +0 Pollution on Main Plaza -> -30% Pollution on Main Plaza
+- +0 Pollution on Administrative Center -> -30% Pollution on Administrative Center
+- -1 Pollution on Train Station -> -30% Pollution on Train Station
+- -2 Pollution on Airport -> +0 Pollution on Airport
+- -30% Pollution on Makers Quarter
+
+### Family 9 - Subsea Works
+Level 1 - Offshore Platform
+- +2 Industry on Coastal Water -> +0 Industry on Coastal Water
+- +0 Money on Oil Deposit -> +1000 Money on Oil Deposit
+- +2 Pollution on Oil Deposit -> +6 Pollution on Oil Deposit
+- +2 Access on Oil Deposit
