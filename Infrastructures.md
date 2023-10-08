@@ -353,3 +353,112 @@
 ### Level 3 - Cinema
 - +6 Influence on Main Plaza -> +1 Influence on Main Plaza
 - +0 Influence on Administrative Center -> +1 Influence on Administrative Center
+
+## Family (PublicOrder06) - Arts
+### Option 1 - Academy of Arts
+- +1 Influence on Science Quarter per adjacent District
+
+### Option 2 - Artist's Studio
+- +1 Influence on Common's Quarter per adjacent District
+
+# Stability
+## Family 1 - Policing
+### Level 1 - City Watch
+- +5 Stability on Garrison -> +1 Stability on Garrison
+
+### Level 2 - Police Force
+- +10 Stability on Garrison -> +1 Stability on Garrison
+- +1 Detection on Garrison
+
+## Family 2 - Public Hygiene
+### Level 1 - Public Fountain
+- +15 Stability -> +5 Stability
+
+### Level 2 - Aqueduct
+- +20 Stability -> +10 Stability
+
+### Level 3 - Sewage Treatment Plant
+- +25 Stability -> +15 Stability
+- -20% Pollution on Farmer's Quarter
+
+## Family 4 - Health
+### Level 1 - Apothecary
+- +1 Stability per Researcher
+
+### Level 2 - Hospital
+- +2 Stability per Researcher -> +1 Stability per Researcher
+
+## Family 5 - Governance
+### Option A - Secret Police
+- +5 Stability on Garrison -> +1 Stability on Garrison
+- +1 Detection on Garrison
+
+### Option B - Neighborhood Watch
+- +5 Stability on Commons Quarter -> +1 Stability on Commons Quarter
+
+### Option C - People's Assembly
+- +3 Stability on District -> +1 Stability on District
+
+# Military
+## Family 1 - Walls
+### Level 1 - Palisades
+- +15 Fortification
+
+### Level 2 - Stone Walls
+- +20 Fortification
+
+### Level 3 - Bastions
+- +20 Fortification
+
+### Level 4 - Bomb Shelters
+- +25 Fortification
+
+## Family 2 - Formation
+### Level 1 - Barracks
+- -10% Unit Industry cost
+
+### Level 2 - Tourney Fields
+- -15% Unit Industry cost
+- +2 Access on Horse Deposit
+
+### Level 3 - Military School
+- -20% Unit Industry Cost
+
+## Family 3 - Reserve
+### Level 1 - Armory
+- +5 Experience on Unit per Iron Access
+- +1 Veterancy Level on Militia Unit
+
+### Level 2 - Conscription Center
+- +1 Veterancy Level on Militia Unit
+
+## Family 4 - Camps
+### Level 1 - Watchtower
+- +2 Vision Range on Main Plaza
+- +2 Vision Range on Garrison
+
+### Level 2 - Fort
+- +1 Combat Strength on Units in or adjacent to Garrison
+- +1 Vision Range on Garrison
+- +1 Detection on Garrison
+
+### Level 3 - Command Compound
+- +1 Combat Strength on Units in or adjacent to Garrison
+- +1 Vision Range on Garrison
+- +1 Detection on Garrison
+- +2 Pollution on Makers Quarter -> +0 Pollution on Makers Quarter
+
+## Family 5 - Bunker
+### Level 1 - Bunker
+- -25% Damage from Bombardment on District
+
+## Family 6 - Anti-Air
+### Level 1 - Anti-Air Surveillance
+- +30 Combat Strength against Air Units on Garrison
+- +1 Detection on Garrison
+- +1 Pollution on Makers Quarter -> +0 Pollution on Makers Quarter
+
+### Level 2 - SAM
+- +30 Combat Strength against Air Units on Garrison
+- +1 Detection on Garrison
+- +2 Pollution on Makers Quarter -> +0 Pollution on Makers Quarter
